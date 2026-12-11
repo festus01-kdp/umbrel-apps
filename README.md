@@ -16,3 +16,4 @@ https://github.com/festus01-kdp/umbrel-apps
 | --- | --- |
 | BluRayVerwaltung | Blu-Ray-Sammlung verwalten: Barcode scannen, Filmdaten und Cover von TMDB |
 | PreisCheck-Sync | Kassenbons und Barcodes von PreisCheck zwischen Mac und Handy abgleichen |
+| USV-Wächter | USV am USB beobachten und den Umbrel bei Stromausfall sauber herunterfahren |

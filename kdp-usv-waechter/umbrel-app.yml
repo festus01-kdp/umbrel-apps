@@ -1,0 +1,31 @@
+manifestVersion: 1
+id: kdp-usv-waechter
+category: automation
+name: USV-Wächter
+version: "1.0.0"
+tagline: Fährt den Umbrel bei Stromausfall sauber herunter
+icon: https://raw.githubusercontent.com/festus01-kdp/umbrel-apps/main/kdp-usv-waechter/icon.svg
+description: >-
+  Beobachtet eine USV am USB-Anschluss (über Network UPS Tools) und fährt den Umbrel bei einem
+  längeren Stromausfall rechtzeitig und sauber herunter. Wann, lässt sich einstellen: nach einigen
+  Minuten auf Batterie, bei niedrigem Akkustand oder geringer Restlaufzeit. Auf Wunsch schaltet die
+  USV danach kurz ab und bei Netzrückkehr wieder ein, damit der Umbrel von selbst neu startet.
+
+
+  Startet im Probelauf: Der Wächter meldet zuerst nur, wann er herunterfahren würde. Nach einem
+  Test auf „Scharf“ stellen. Home Assistant kann die USV über die NUT-Integration (Port 3493)
+  mitlesen.
+developer: KDP
+website: https://github.com/festus01-kdp
+submitter: KDP
+submission: https://github.com/festus01-kdp/umbrel-apps
+repo: ""
+support: https://github.com/festus01-kdp/umbrel-apps/issues
+port: 8734
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+dependencies: []
+releaseNotes: >-
+  Erste Version
