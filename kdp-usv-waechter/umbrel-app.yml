@@ -2,7 +2,7 @@ manifestVersion: 1
 id: kdp-usv-waechter
 category: automation
 name: USV-Wächter
-version: "1.0.0"
+version: "1.0.1"
 tagline: Fährt den Umbrel bei Stromausfall sauber herunter
 icon: https://raw.githubusercontent.com/festus01-kdp/umbrel-apps/main/kdp-usv-waechter/icon.svg
 description: >-
@@ -28,4 +28,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Erste Version
+  Hersteller wird nicht mehr doppelt angezeigt, Auswahl Probelauf/Scharf im Dunkelmodus eindeutig

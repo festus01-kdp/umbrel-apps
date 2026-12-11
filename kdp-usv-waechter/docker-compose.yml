@@ -7,7 +7,7 @@ services:
       APP_PORT: 8080
 
   waechter:
-    image: ghcr.io/festus01-kdp/usv-waechter:1.0.0@sha256:c290d91bf905b76a1be135cc4e1a4490b65618b4c7087b11bb1ea1cea1ec78ab
+    image: ghcr.io/festus01-kdp/usv-waechter:1.0.1@sha256:3db77beb1be392d11407152b95cce02607117b11b7bed927c9417fc200f9052a
     # privileged: Zugriff auf die USV am USB (auch nach neu Stecken des Kabels)
     # root + /run/dbus: Herunterfahren des Umbrel über den Systembus, wie in umbrelOS selbst
     privileged: true
